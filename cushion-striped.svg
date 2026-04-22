@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 -10 140 160" width="140" height="160">
+  <defs>
+    <clipPath id="clip1">
+      <path d="M10,8 Q50,-2 90,8 Q112,18 115,55 Q118,95 110,118 Q90,135 50,137 Q10,135 -8,118 Q-15,95 -12,55 Q-10,18 10,8 Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clip1)">
+    <line x1="-20" y1="-10" x2="-20" y2="150" stroke="#b0a898" stroke-width="0.8"/>
+    <line x1="-12" y1="-10" x2="-12" y2="150" stroke="#b0a898" stroke-width="0.8"/>
+    <line x1="-4" y1="-10" x2="-4" y2="150" stroke="#b0a898" stroke-width="0.8"/>
+    <line x1="4" y1="-10" x2="4" y2="150" stroke="#b0a898" stroke-width="0.8"/>
+    <line x1="12" y1="-10" x2="12" y2="150" stroke="#b0a898" stroke-width="0.8"/>
+    <line x1="20" y1="-10" x2="20" y2="150" stroke="#b0a898" stroke-width="0.8"/>
+    <line x1="28" y1="-10" x2="28" y2="150" stroke="#b0a898" stroke-width="0.8"/>
+    <line x1="36" y1="-10" x2="36" y2="150" stroke="#b0a898" stroke-width="0.8"/>
+    <line x1="44" y1="-10" x2="44" y2="150" stroke="#b0a898" stroke-width="0.8"/>
+    <line x1="52" y1="-10" x2="52" y2="150" stroke="#b0a898" stroke-width="0.8"/>
+    <line x1="60" y1="-10" x2="60" y2="150" stroke="#b0a898" stroke-width="0.8"/>
+    <line x1="68" y1="-10" x2="68" y2="150" stroke="#b0a898" stroke-width="0.8"/>
+    <line x1="76" y1="-10" x2="76" y2="150" stroke="#b0a898" stroke-width="0.8"/>
+    <line x1="84" y1="-10" x2="84" y2="150" stroke="#b0a898" stroke-width="0.8"/>
+    <line x1="92" y1="-10" x2="92" y2="150" stroke="#b0a898" stroke-width="0.8"/>
+    <line x1="100" y1="-10" x2="100" y2="150" stroke="#b0a898" stroke-width="0.8"/>
+    <line x1="108" y1="-10" x2="108" y2="150" stroke="#b0a898" stroke-width="0.8"/>
+    <line x1="116" y1="-10" x2="116" y2="150" stroke="#b0a898" stroke-width="0.8"/>
+  </g>
+  <path d="M10,8 Q50,-2 90,8 Q112,18 115,55 Q118,95 110,118 Q90,135 50,137 Q10,135 -8,118 Q-15,95 -12,55 Q-10,18 10,8 Z" fill="none" stroke="#9a9080" stroke-width="1.2"/>
+  <path d="M15,14 Q50,5 85,14 Q105,22 108,58 Q110,92 103,112 Q85,127 50,129 Q15,127 -3,112 Q-8,92 -5,58 Q-3,22 15,14 Z" fill="none" stroke="#c0b8ae" stroke-width="0.6"/>
+  <circle cx="50" cy="68" r="3" fill="none" stroke="#9a9080" stroke-width="0.8"/>
+  <line x1="50" y1="68" x2="15" y2="14" stroke="#c0b8ae" stroke-width="0.4"/>
+  <line x1="50" y1="68" x2="85" y2="14" stroke="#c0b8ae" stroke-width="0.4"/>
+  <line x1="50" y1="68" x2="-3" y2="112" stroke="#c0b8ae" stroke-width="0.4"/>
+  <line x1="50" y1="68" x2="103" y2="112" stroke="#c0b8ae" stroke-width="0.4"/>
+</svg>

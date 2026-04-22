@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wovenwood – Cushion Guide</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600&family=Lato:wght@300;400;700&display=swap');
+
+    :root {
+      --color-cream:        #F5EFE6;
+      --color-warm-white:   #FAF7F2;
+      --color-text-dark:    #2C2A25;
+      --color-text-mid:     #5A5449;
+      --color-dark-brown:   #1E1A14;
+      --color-footer-text:  #E8E0D4;
+      --color-border:       #D9CFC2;
+      --color-button-text:  #2C2A25;
+      --color-button-border:#2C2A25;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--color-cream);
+      font-family: 'Lato', sans-serif;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      color: var(--color-text-dark);
+      margin: 0;
+      padding: 0;
+    }
+
+    /* ─── UTILITY ─── */
+    .container {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 40px;
+    }
+
+    .section-rule {
+      display: block;
+      width: 80px;
+      height: 1px;
+      background: var(--color-border);
+      margin: 0 auto;
+    }
+
+    /* ═══════════════════════════════════════════
+       SECTION 1 — HERO
+    ═══════════════════════════════════════════ */
+    .hero {
+      position: relative;
+      width: 100%;
+      min-height: 480px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-image: url('hero_banner.png');
+      background-size: cover;
+      background-position: center;
+      background-color: #2a2218;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.35);
+    }
+
+    .hero__inner {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+      padding: 60px 24px;
+    }
+
+    .hero__title {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 300;
+      font-size: 72px;
+      color: #F5EFE6;
+      letter-spacing: 0.06em;
+      line-height: 1.1;
+    }
+
+    .hero__tagline {
+      font-family: 'Lato', sans-serif;
+      font-weight: 400;
+      font-size: 11px;
+      text-transform: uppercase;
+      color: #D9CFC2;
+      letter-spacing: 0.3em;
+      margin-top: 12px;
+    }
+
+    .hero__body {
+      font-family: 'Lato', sans-serif;
+      font-weight: 300;
+      font-size: 14px;
+      color: #E8E0D4;
+      max-width: 480px;
+      margin: 20px auto 0;
+      line-height: 1.9;
+    }
+
+    /* ═══════════════════════════════════════════
+       SECTION 2 — THE FINISHING TOUCH
+    ═══════════════════════════════════════════ */
+    .finishing-touch {
+      background: var(--color-warm-white);
+      padding: 80px 40px;
+    }
+
+    .finishing-touch__grid {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 55% 45%;
+      gap: 64px;
+      align-items: center;
+    }
+
+    .finishing-touch__heading {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 400;
+      font-style: italic;
+      font-size: 32px;
+      color: var(--color-text-dark);
+      margin-bottom: 24px;
+      line-height: 1.25;
+    }
+
+    .finishing-touch__body {
+      font-family: 'Lato', sans-serif;
+      font-weight: 300;
+      font-size: 14px;
+      line-height: 1.85;
+      color: var(--color-text-mid);
+      max-width: 420px;
+    }
+
+    .finishing-touch__body + .finishing-touch__body {
+      margin-top: 16px;
+    }
+
+    .finishing-touch__image {
+      width: 100%;
+      height: 320px;
+      object-fit: cover;
+      border-radius: 2px;
+      display: block;
+    }
+
+    /* ═══════════════════════════════════════════
+       SECTION 3 — HOW TO MIX & MATCH
+    ═══════════════════════════════════════════ */
+    .mix-match {
+      background: var(--color-cream);
+      padding: 80px 40px;
+    }
+
+    .mix-match__inner {
+      max-width: 1000px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .section-label {
+      font-family: 'Lato', sans-serif;
+      font-weight: 400;
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      color: var(--color-text-dark);
+    }
+
+    .mix-match__subtext {
+      font-family: 'Lato', sans-serif;
+      font-weight: 300;
+      font-size: 13px;
+      color: var(--color-text-mid);
+      margin-top: 12px;
+      margin-bottom: 48px;
+      line-height: 1.7;
+    }
+
+    .mix-match__grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 32px;
+      text-align: center;
+    }
+
+    .mix-match__col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    /* Cushion illustration images (external SVGs) */
+    .cushion-illus-img {
+      width: 110px;
+      height: auto;
+      display: block;
+      flex-shrink: 0;
+    }
+
+    /* Combo column */
+    .combo-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      align-items: center;
+    }
+
+    .combo-group {
+      display: flex;
+      align-items: flex-end;
+      gap: -4px;
+    }
+
+    .combo-piece {
+      width: 40px;
+      height: 50px;
+      border-radius: 2px;
+      overflow: hidden;
+      border: 1px solid var(--color-border);
+    }
+
+    .combo-piece:nth-child(2) {
+      margin-left: -6px;
+      margin-bottom: 4px;
+      z-index: 1;
+    }
+
+    .combo-piece:nth-child(3) {
+      margin-left: -6px;
+      z-index: 2;
+    }
+
+    .mix-match__type-label {
+      font-family: 'Lato', sans-serif;
+      font-weight: 700;
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--color-text-dark);
+      margin-top: 16px;
+    }
+
+    .mix-match__caption {
+      font-family: 'Lato', sans-serif;
+      font-weight: 300;
+      font-size: 13px;
+      color: var(--color-text-mid);
+      margin-top: 8px;
+      line-height: 1.65;
+    }
+
+    .mix-match__closing {
+      font-family: 'Lato', sans-serif;
+      font-weight: 300;
+      font-style: italic;
+      font-size: 13px;
+      color: var(--color-text-mid);
+      text-align: center;
+      margin-top: 48px;
+      line-height: 1.7;
+    }
+
+    /* ═══════════════════════════════════════════
+       SECTION 4 — CUSHION COLLECTION
+    ═══════════════════════════════════════════ */
+    .collection {
+      background: var(--color-warm-white);
+      padding: 80px 40px;
+    }
+
+    .collection__inner {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .collection__heading {
+      font-family: 'Lato', sans-serif;
+      font-weight: 400;
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      color: var(--color-text-dark);
+      text-align: center;
+      margin-bottom: 48px;
+    }
+
+    .collection__grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 32px;
+    }
+
+    .collection__card {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .collection__img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 2px;
+      display: block;
+    }
+
+    .collection__type-label {
+      font-family: 'Lato', sans-serif;
+      font-weight: 700;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      color: var(--color-text-dark);
+      margin-top: 20px;
+    }
+
+    .collection__desc {
+      font-family: 'Lato', sans-serif;
+      font-weight: 300;
+      font-size: 14px;
+      line-height: 1.85;
+      color: var(--color-text-mid);
+      margin-top: 8px;
+    }
+
+    /* ═══════════════════════════════════════════
+       SECTION 5 — CURATION SERVICE
+    ═══════════════════════════════════════════ */
+    .curation {
+      background: var(--color-cream);
+      padding: 80px 40px;
+    }
+
+    .curation__grid {
+      max-width: 1140px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 55% 45%;
+      gap: 80px;
+      align-items: start;
+    }
+
+    .curation__tag {
+      font-family: 'Lato', sans-serif;
+      font-weight: 400;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.22em;
+      color: var(--color-text-dark);
+      display: block;
+      margin-bottom: 28px;
+    }
+
+    .curation__intro-italic {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 400;
+      font-style: italic;
+      font-size: 26px;
+      color: var(--color-text-dark);
+      line-height: 1.5;
+      margin-bottom: 24px;
+    }
+
+    .curation__body {
+      font-family: 'Lato', sans-serif;
+      font-weight: 300;
+      font-size: 14px;
+      line-height: 1.85;
+      color: var(--color-text-mid);
+    }
+
+    .curation__body--p1 { margin-bottom: 16px; }
+    .curation__body--p2 { margin-bottom: 48px; }
+
+    .curation__steps {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px 40px;
+      margin-top: 8px;
+    }
+
+    .curation__step {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .step-icon {
+      width: 26px;
+      height: 26px;
+      display: block;
+      flex-shrink: 0;
+      margin-bottom: 14px;
+    }
+
+    .step-label {
+      font-family: 'Lato', sans-serif;
+      font-weight: 700;
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--color-text-dark);
+      margin-bottom: 8px;
+    }
+
+    .step-desc {
+      font-family: 'Lato', sans-serif;
+      font-weight: 300;
+      font-size: 13px;
+      color: var(--color-text-mid);
+      line-height: 1.7;
+    }
+
+    .curation__image {
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+      border-radius: 2px;
+      display: block;
+    }
+
+    /* ═══════════════════════════════════════════
+       SECTION 6 — FOOTER / CTA
+    ═══════════════════════════════════════════ */
+    .footer {
+      background-color: var(--color-dark-brown);
+      background-image: linear-gradient(rgba(0,0,0,0.62), rgba(0,0,0,0.62)), url('photo1.png');
+      background-size: cover;
+      background-position: center;
+      padding: 72px 40px;
+      text-align: center;
+    }
+
+    .footer__headline {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 300;
+      font-style: italic;
+      font-size: 36px;
+      color: var(--color-footer-text);
+      letter-spacing: 0.02em;
+      line-height: 1.2;
+    }
+
+    .footer__subtext {
+      font-family: 'Lato', sans-serif;
+      font-weight: 300;
+      font-size: 13px;
+      color: #A89E92;
+      letter-spacing: 0.05em;
+      margin-top: 16px;
+      line-height: 1.7;
+      max-width: 500px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .footer__cta {
+      display: inline-block;
+      border: 1px solid var(--color-border);
+      background: transparent;
+      color: var(--color-footer-text);
+      font-family: 'Lato', sans-serif;
+      font-weight: 400;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.25em;
+      padding: 14px 40px;
+      margin-top: 36px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background 0.3s ease;
+    }
+
+    .footer__cta:hover {
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .footer__rule {
+      display: block;
+      width: 80px;
+      height: 1px;
+      background: #3a3428;
+      margin: 40px auto 0;
+    }
+
+    .footer__brand {
+      font-family: 'Lato', sans-serif;
+      font-weight: 400;
+      font-size: 12px;
+      color: #C8BFB3;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      margin-top: 24px;
+      opacity: 0.85;
+    }
+
+    /* ═══════════════════════════════════════════
+       RESPONSIVE — BELOW 768px
+    ═══════════════════════════════════════════ */
+    @media (max-width: 768px) {
+
+      .hero__title {
+        font-size: 44px;
+      }
+
+      .finishing-touch {
+        padding: 48px 24px;
+      }
+
+      .finishing-touch__grid {
+        grid-template-columns: 1fr;
+        gap: 36px;
+      }
+
+      .finishing-touch__image {
+        height: 260px;
+      }
+
+      .mix-match {
+        padding: 48px 24px;
+      }
+
+      .mix-match__grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 28px;
+      }
+
+      .collection {
+        padding: 48px 24px;
+      }
+
+      .collection__grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .curation {
+        padding: 48px 24px;
+      }
+
+      .curation__grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .footer {
+        padding: 56px 24px;
+      }
+
+      .footer__headline {
+        font-size: 28px;
+      }
+
+      .container {
+        padding: 0 24px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero__title {
+        font-size: 38px;
+      }
+
+      .mix-match__grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       SECTION 1 — HERO
+  ═══════════════════════════════════════════ -->
+  <section class="hero">
+    <div class="hero__inner">
+      <h1 class="hero__title">Cushion Guide</h1>
+      <p class="hero__tagline">Curated. Textural. Uniquely Yours.</p>
+      <p class="hero__body">
+        At Wovenwood, we specialise in one-of-a-kind, handcrafted and vintage textile
+        cushions. Each piece is thoughtfully sourced for its quality, character and
+        timeless appeal.
+      </p>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       SECTION 2 — THE FINISHING TOUCH
+  ═══════════════════════════════════════════ -->
+  <section class="finishing-touch">
+    <div class="finishing-touch__grid">
+      <div class="finishing-touch__left">
+        <h2 class="finishing-touch__heading">The Finishing Touch</h2>
+        <p class="finishing-touch__body">
+          Cushions are more than an accent – they bring comfort, texture and
+          personality to your space. The right combination can tie a room together
+          effortlessly and make it feel collected over time.
+        </p>
+        <p class="finishing-touch__body">
+          Below, we share our go-to guide for mixing and matching cushions
+          with confidence.
+        </p>
+      </div>
+      <div class="finishing-touch__right">
+        <img
+          class="finishing-touch__image"
+          src="https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?w=600&auto=format&fit=crop&q=80"
+          alt="Cushions styled on a warm neutral bench"
+          loading="lazy"
+        />
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       SECTION 3 — HOW TO MIX & MATCH
+  ═══════════════════════════════════════════ -->
+  <section class="mix-match">
+    <div class="mix-match__inner">
+      <p class="section-label">How to Mix &amp; Match: Our Formula for 3</p>
+      <p class="mix-match__subtext">
+        A beautifully balanced combination includes one of each: geometric/linear,
+        solid and organic/floral.
+      </p>
+
+      <div class="mix-match__grid">
+
+        <!-- Column 1: Geometric / Linear -->
+        <div class="mix-match__col">
+          <img class="cushion-illus-img" src="cushion-striped.svg" alt="Geometric striped cushion illustration" />
+          <p class="mix-match__type-label">1. Geometric / Linear</p>
+          <p class="mix-match__caption">Adds structure and visual interest.</p>
+        </div>
+
+        <!-- Column 2: Solid -->
+        <div class="mix-match__col">
+          <img class="cushion-illus-img" src="cushion-solid.svg" alt="Solid cushion illustration" />
+          <p class="mix-match__type-label">2. Solid</p>
+          <p class="mix-match__caption">Provides balance and lets the other patterns shine.</p>
+        </div>
+
+        <!-- Column 3: Organic / Floral -->
+        <div class="mix-match__col">
+          <img class="cushion-illus-img" src="cushion-floral.svg" alt="Organic floral cushion illustration" />
+          <p class="mix-match__type-label">3. Organic / Floral</p>
+          <p class="mix-match__caption">Brings softness, movement and a touch of nature.</p>
+        </div>
+
+        <!-- Column 4: Example Combinations -->
+        <div class="mix-match__col">
+          <div class="combo-stack">
+
+            <!-- Combo grouping 1 -->
+            <div style="display:flex; align-items:flex-end; position:relative; width:104px; height:62px;">
+              <!-- Stripe piece -->
+              <div class="combo-piece" style="position:absolute; left:0; bottom:0; z-index:1;">
+                <svg viewBox="0 0 40 50" width="40" height="50" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="40" height="50" fill="#F5EFE6"/>
+                  <rect x="0"  width="3" height="50" fill="#C5B9AA"/>
+                  <rect x="6"  width="3" height="50" fill="#C5B9AA"/>
+                  <rect x="12" width="3" height="50" fill="#C5B9AA"/>
+                  <rect x="18" width="3" height="50" fill="#C5B9AA"/>
+                  <rect x="24" width="3" height="50" fill="#C5B9AA"/>
+                  <rect x="30" width="3" height="50" fill="#C5B9AA"/>
+                  <rect x="36" width="3" height="50" fill="#C5B9AA"/>
+                </svg>
+              </div>
+              <!-- Solid piece -->
+              <div class="combo-piece" style="position:absolute; left:28px; bottom:5px; z-index:2; background:#C5B9AA;"></div>
+              <!-- Organic piece -->
+              <div class="combo-piece" style="position:absolute; left:56px; bottom:0; z-index:3; overflow:hidden;">
+                <svg viewBox="0 0 40 50" width="40" height="50" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="40" height="50" fill="#F5EFE6"/>
+                  <circle cx="10" cy="12" r="3" fill="none" stroke="#8A9B7A" stroke-width="1.2"/>
+                  <ellipse cx="28" cy="20" rx="3" ry="4" fill="none" stroke="#8A9B7A" stroke-width="1.2" transform="rotate(-15 28 20)"/>
+                  <circle cx="18" cy="34" r="2.5" fill="none" stroke="#8A9B7A" stroke-width="1.2"/>
+                  <ellipse cx="8" cy="42" rx="2" ry="3.5" fill="none" stroke="#8A9B7A" stroke-width="1.2" transform="rotate(20 8 42)"/>
+                  <circle cx="32" cy="44" r="2" fill="none" stroke="#8A9B7A" stroke-width="1.2"/>
+                </svg>
+              </div>
+            </div>
+
+            <!-- Combo grouping 2 -->
+            <div style="display:flex; align-items:flex-end; position:relative; width:104px; height:62px; margin-top:10px;">
+              <!-- Organic piece -->
+              <div class="combo-piece" style="position:absolute; left:0; bottom:0; z-index:1; overflow:hidden;">
+                <svg viewBox="0 0 40 50" width="40" height="50" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="40" height="50" fill="#F5EFE6"/>
+                  <ellipse cx="20" cy="15" rx="4" ry="5.5" fill="none" stroke="#8A9B7A" stroke-width="1.2" transform="rotate(10 20 15)"/>
+                  <circle cx="10" cy="32" r="3" fill="none" stroke="#8A9B7A" stroke-width="1.2"/>
+                  <circle cx="30" cy="38" r="2.5" fill="none" stroke="#8A9B7A" stroke-width="1.2"/>
+                </svg>
+              </div>
+              <!-- Solid piece -->
+              <div class="combo-piece" style="position:absolute; left:28px; bottom:5px; z-index:2; background:#C5B9AA;"></div>
+              <!-- Stripe piece -->
+              <div class="combo-piece" style="position:absolute; left:56px; bottom:0; z-index:3; overflow:hidden;">
+                <svg viewBox="0 0 40 50" width="40" height="50" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="40" height="50" fill="#F5EFE6"/>
+                  <rect x="0"  width="3" height="50" fill="#C5B9AA"/>
+                  <rect x="6"  width="3" height="50" fill="#C5B9AA"/>
+                  <rect x="12" width="3" height="50" fill="#C5B9AA"/>
+                  <rect x="18" width="3" height="50" fill="#C5B9AA"/>
+                  <rect x="24" width="3" height="50" fill="#C5B9AA"/>
+                  <rect x="30" width="3" height="50" fill="#C5B9AA"/>
+                  <rect x="36" width="3" height="50" fill="#C5B9AA"/>
+                </svg>
+              </div>
+            </div>
+
+          </div>
+          <p class="mix-match__type-label">Example Combinations</p>
+        </div>
+
+      </div><!-- /.mix-match__grid -->
+
+      <p class="mix-match__closing">
+        Play with scale, texture and tone within the same colour story<br>
+        to create a layered, collected look.
+      </p>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       SECTION 4 — CUSHION COLLECTION
+  ═══════════════════════════════════════════ -->
+  <section class="collection">
+    <div class="collection__inner">
+      <h2 class="collection__heading">Our Cushion Collection: Three Distinct Types</h2>
+      <div class="collection__grid">
+
+        <!-- Card 1 -->
+        <div class="collection__card">
+          <img
+            class="collection__img"
+            src="photo2.png"
+            alt="Hand block printed cushion"
+            loading="lazy"
+          />
+          <p class="collection__type-label">Hand Block Printed</p>
+          <p class="collection__desc">
+            Created using age-old techniques, our hand block printed cushions
+            feature artisanal prints with subtle imperfections that make each piece truly unique.
+          </p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="collection__card">
+          <img
+            class="collection__img"
+            src="photo3.png"
+            alt="Handwoven textured cushion"
+            loading="lazy"
+          />
+          <p class="collection__type-label">Handwoven</p>
+          <p class="collection__desc">
+            Woven by hand using natural fibres, these cushions bring beautiful
+            texture, depth and a sense of craftsmanship to your space.
+          </p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="collection__card">
+          <img
+            class="collection__img"
+            src="photo4.png"
+            alt="Vintage textile cushion"
+            loading="lazy"
+          />
+          <p class="collection__type-label">Vintage Textiles</p>
+          <p class="collection__desc">
+            Sourced from around the world, our vintage cushions carry the story
+            of their past. Each piece is one-of-a-kind and rich in character and history.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       SECTION 5 — CURATION SERVICE
+  ═══════════════════════════════════════════ -->
+  <section class="curation">
+    <div class="curation__grid">
+
+      <!-- LEFT COLUMN -->
+      <div class="curation__left">
+
+        <!-- Block 1: Section tag -->
+        <span class="curation__tag">Complimentary Cushion Curation Service</span>
+
+        <!-- Block 2: Italic headline (single element, two lines) -->
+        <p class="curation__intro-italic">
+          Not sure where to start?<br>
+          Let us take the guesswork out of styling.
+        </p>
+
+        <!-- Block 3: Body para 1 -->
+        <p class="curation__body curation__body--p1">
+          Our complimentary cushion curation service is designed to help you
+          find the perfect combination for your space.
+        </p>
+
+        <!-- Block 4: Body para 2 -->
+        <p class="curation__body curation__body--p2">
+          All you need to do is send us a few details and we'll take care of the rest.
+        </p>
+
+        <!-- Block 5: 4-Step grid (always last) -->
+        <div class="curation__steps">
+
+          <!-- Step 1 — Camera (top-left) -->
+          <div class="curation__step">
+            <svg class="step-icon" width="26" height="26" viewBox="0 0 24 24" fill="none"
+                 stroke="#2C2A25" stroke-width="1.2" stroke-linecap="round">
+              <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+              <circle cx="12" cy="13" r="4"/>
+            </svg>
+            <p class="step-label">1. Send Us Your Space</p>
+            <p class="step-desc">Send an image of your space along with any foundational pieces (rug, artwork, lighting).</p>
+          </div>
+
+          <!-- Step 2 — Envelope (top-right) -->
+          <div class="curation__step">
+            <svg class="step-icon" width="26" height="26" viewBox="0 0 24 24" fill="none"
+                 stroke="#2C2A25" stroke-width="1.2" stroke-linecap="round">
+              <rect x="2" y="4" width="20" height="16" rx="2"/>
+              <polyline points="2,4 12,13 22,4"/>
+            </svg>
+            <p class="step-label">2. We Curate</p>
+            <p class="step-desc">We thoughtfully select an assortment of cushions tailored to your space.</p>
+          </div>
+
+          <!-- Step 3 — Grid squares (bottom-left) -->
+          <div class="curation__step">
+            <svg class="step-icon" width="26" height="26" viewBox="0 0 24 24" fill="none"
+                 stroke="#2C2A25" stroke-width="1.2" stroke-linecap="round">
+              <rect x="3" y="3" width="7" height="7"/>
+              <rect x="14" y="3" width="7" height="7"/>
+              <rect x="3" y="14" width="7" height="7"/>
+              <rect x="14" y="14" width="7" height="7"/>
+            </svg>
+            <p class="step-label">3. Receive Your Mood Board</p>
+            <p class="step-desc">You'll receive a personalised mood board so you can envision the look.</p>
+          </div>
+
+          <!-- Step 4 — Heart (bottom-right) -->
+          <div class="curation__step">
+            <svg class="step-icon" width="26" height="26" viewBox="0 0 24 24" fill="none"
+                 stroke="#2C2A25" stroke-width="1.2" stroke-linecap="round">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+            </svg>
+            <p class="step-label">4. Love Your Space</p>
+            <p class="step-desc">Easily shop your curated selection and bring your space to life.</p>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- RIGHT COLUMN: image only -->
+      <div class="curation__right">
+        <img
+          class="curation__image"
+          src="photo.png"
+          alt="Mood board and cushion swatches"
+          loading="lazy"
+        />
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       SECTION 6 — FOOTER / CTA
+  ═══════════════════════════════════════════ -->
+  <footer class="footer">
+    <p class="footer__headline">Beautifully considered. Effortlessly yours.</p>
+    <p class="footer__subtext">
+      Explore our cushion collection or let us curate the perfect combination
+      for your space.
+    </p>
+    <a href="#" class="footer__cta">Explore Cushions</a>
+    <span class="footer__rule"></span>
+    <p class="footer__brand">Wovenwood &nbsp;·&nbsp; Cushion Guide</p>
+  </footer>
+
+</body>
+</html>

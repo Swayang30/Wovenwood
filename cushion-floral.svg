@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 -10 140 160" width="140" height="160">
+  <defs>
+    <clipPath id="clip3">
+      <path d="M10,8 Q50,-2 90,8 Q112,18 115,55 Q118,95 110,118 Q90,135 50,137 Q10,135 -8,118 Q-15,95 -12,55 Q-10,18 10,8 Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clip3)" stroke="#9a9080" stroke-width="0.7" fill="none">
+    <path d="M25,100 Q28,70 35,45"/>
+    <path d="M35,45 Q28,38 22,32"/>
+    <path d="M35,45 Q42,40 45,33"/>
+    <path d="M30,65 Q22,60 18,55"/>
+    <path d="M30,65 Q37,58 40,52"/>
+    <ellipse cx="22" cy="31" rx="5" ry="8" transform="rotate(-30,22,31)"/>
+    <ellipse cx="46" cy="32" rx="5" ry="8" transform="rotate(30,46,32)"/>
+    <ellipse cx="17" cy="53" rx="4" ry="7" transform="rotate(-40,17,53)"/>
+    <ellipse cx="41" cy="51" rx="4" ry="7" transform="rotate(40,41,51)"/>
+    <circle cx="36" cy="44" r="3"/>
+    <circle cx="36" cy="44" r="1.5" fill="#9a9080" stroke="none"/>
+    <path d="M60,115 Q65,85 70,60"/>
+    <path d="M70,60 Q63,52 58,44"/>
+    <path d="M70,60 Q76,52 80,44"/>
+    <path d="M66,80 Q58,73 55,67"/>
+    <path d="M66,80 Q73,73 78,67"/>
+    <ellipse cx="57" cy="42" rx="5" ry="8" transform="rotate(-25,57,42)"/>
+    <ellipse cx="81" cy="43" rx="5" ry="8" transform="rotate(25,81,43)"/>
+    <ellipse cx="53" cy="65" rx="4" ry="7" transform="rotate(-35,53,65)"/>
+    <ellipse cx="79" cy="66" rx="4" ry="7" transform="rotate(35,79,66)"/>
+    <circle cx="71" cy="59" r="3"/>
+    <circle cx="71" cy="59" r="1.5" fill="#9a9080" stroke="none"/>
+    <path d="M88,95 Q85,80 90,70"/>
+    <ellipse cx="83" cy="74" rx="3.5" ry="6" transform="rotate(-20,83,74)"/>
+    <ellipse cx="92" cy="69" rx="3.5" ry="6" transform="rotate(20,92,69)"/>
+    <path d="M15,95 Q18,82 14,72"/>
+    <ellipse cx="10" cy="75" rx="3" ry="5" transform="rotate(-15,10,75)"/>
+    <ellipse cx="18" cy="71" rx="3" ry="5" transform="rotate(15,18,71)"/>
+    <circle cx="44" cy="88" r="1.5" fill="#9a9080" stroke="none"/>
+    <circle cx="48" cy="92" r="1.5" fill="#9a9080" stroke="none"/>
+    <circle cx="40" cy="93" r="1.5" fill="#9a9080" stroke="none"/>
+    <circle cx="80" cy="100" r="1.5" fill="#9a9080" stroke="none"/>
+    <circle cx="84" cy="107" r="1.5" fill="#9a9080" stroke="none"/>
+  </g>
+  <path d="M10,8 Q50,-2 90,8 Q112,18 115,55 Q118,95 110,118 Q90,135 50,137 Q10,135 -8,118 Q-15,95 -12,55 Q-10,18 10,8 Z" fill="none" stroke="#9a9080" stroke-width="1.2"/>
+  <path d="M15,14 Q50,5 85,14 Q105,22 108,58 Q110,92 103,112 Q85,127 50,129 Q15,127 -3,112 Q-8,92 -5,58 Q-3,22 15,14 Z" fill="none" stroke="#c0b8ae" stroke-width="0.6"/>
+  <circle cx="50" cy="68" r="3" fill="none" stroke="#9a9080" stroke-width="0.8"/>
+  <line x1="50" y1="68" x2="15" y2="14" stroke="#c0b8ae" stroke-width="0.4"/>
+  <line x1="50" y1="68" x2="85" y2="14" stroke="#c0b8ae" stroke-width="0.4"/>
+  <line x1="50" y1="68" x2="-3" y2="112" stroke="#c0b8ae" stroke-width="0.4"/>
+  <line x1="50" y1="68" x2="103" y2="112" stroke="#c0b8ae" stroke-width="0.4"/>
+</svg>
